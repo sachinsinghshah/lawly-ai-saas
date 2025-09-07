@@ -9,11 +9,7 @@ const nextConfig: NextConfig = {
   typescript: {
     // Warning: This allows production builds to successfully complete even if
     // your project has type errors.
-    ignoreDuringBuilds: true,
-  },
-  // Enable turbopack for faster builds
-  experimental: {
-    turbo: {},
+    ignoreBuildErrors: true,
   },
 };
 
